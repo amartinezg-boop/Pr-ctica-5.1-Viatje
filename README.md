@@ -1,7 +1,7 @@
 # Eines de Google
 
 | Eina | | Propòsit | | Target |
-| :---: | | :---: | | :---: |
+| :--- | | :--- | | :--- |
 | Gmail | | Enviem correus per compartir informació | | Persones o empreses | 
 | Calendar | | Organitza el teu horari | | Equips i famílies | 
 | Drive | | Organitza els teus arxius | | Qualsevol usuari | 
